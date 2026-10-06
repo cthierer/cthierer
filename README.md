@@ -18,9 +18,4 @@ I’ve worked as an engineer, technical lead, and engineering manager while stay
 
 My primary tools are **Go, Node.js, TypeScript, and React**, supported by experience with AWS, distributed services, accessibility, observability, and production operations.
 
-## Current focus
-
-I’m based in the Baltimore–Washington, DC area and am interested in software engineering management roles involving platforms, developer tools, web services, creative technology, education, science, or community-focused products.
-
-I’m also open to senior individual contributor roles with meaningful technical ownership.
 
